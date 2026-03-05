@@ -1,0 +1,9 @@
+.listItem{
+    background-color: aqua;
+    margin: 6px;
+    border: 1px solid seagreen;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
